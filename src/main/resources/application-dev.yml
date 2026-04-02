@@ -1,0 +1,14 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+logging:
+  level:
+    ru.pilltime: DEBUG
+    org.springframework.web: INFO
+
+management:
+  endpoint:
+    health:
+      show-details: always
